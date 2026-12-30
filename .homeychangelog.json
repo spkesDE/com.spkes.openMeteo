@@ -100,5 +100,8 @@
   },
   "2.0.10": {
     "en": "Add region-aware weather model selection"
+  },
+  "2.0.11": {
+    "en": "Fix repair error and keep the selected weather model during repair"
   }
 }
