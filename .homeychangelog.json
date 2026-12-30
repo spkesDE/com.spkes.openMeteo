@@ -103,5 +103,8 @@
   },
   "2.0.11": {
     "en": "Fix repair error and keep the selected weather model during repair"
+  },
+  "2.0.12": {
+    "en": "Fix missing weather updates after repairing a device"
   }
 }
