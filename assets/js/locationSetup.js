@@ -296,6 +296,7 @@
                 locationObject = result && result.location;
                 if (result && result.timezone) {
                     timezone.value = result.timezone;
+                    if (!timezone.value) timezone.value = "auto";
                 }
                 if (result && result.forecast !== undefined) {
                     forecast.value = result.forecast;
