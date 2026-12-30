@@ -254,7 +254,7 @@ class WeatherDriver extends Homey.Driver {
             await device.setStoreValue("forecastMode", normalizeForecastMode(data.forecastMode));
             await device.setStoreValue("forecastHours", normalizeForecastHours(data.forecastHours));
             await device.setStoreValue("forecastHour", normalizeForecastHour(data.forecastHour));
-            const weatherModel = normalizeWeatherModelForLocation(data.weatherModel, data.location);
+            const weatherModel = normalizeWeatherModelForLocation(data.weatherModel || state.weatherModel, data.location);
             await device.setStoreValue("weatherModel", weatherModel);
             await device.setStoreValue("unitSystem", WeatherUnits.normalize(data.unitSystem));
             state.unitSystem = WeatherUnits.normalize(data.unitSystem);
