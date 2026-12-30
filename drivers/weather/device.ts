@@ -602,7 +602,7 @@ export default class WeatherDevice extends Homey.Device {
         let store = this.getStore() as DeviceStore;
         return {
             location: store.location,
-            timezone: store.timezone,
+            timezone: store.timezone || store.location?.timezone,
             forecast: normalizeForecastDays(store.forecast),
             forecastMode: normalizeForecastMode(store.forecastMode, store.forecast !== undefined),
             forecastHours: normalizeForecastHours(store.forecastHours),

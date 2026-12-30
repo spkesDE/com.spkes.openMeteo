@@ -415,7 +415,7 @@ class WeatherDriver extends Homey.Driver {
     private createSessionState(store?: SessionStateStore): SessionState {
         return {
             location: store?.location,
-            timezone: store?.timezone,
+            timezone: store?.timezone || store?.location?.timezone,
             unitSystem: WeatherUnits.normalize(
                 store?.unitSystem,
                 store?.windSpeedUnit,
