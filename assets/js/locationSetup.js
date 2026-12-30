@@ -125,10 +125,9 @@
         function renderWeatherModelInfo() {
             const option = weatherModel.options[weatherModel.selectedIndex];
             const timing = weatherModelTimings[weatherModel.value] || weatherModelTimings.best_match;
-            weatherModelDescription.textContent = translate(
-                option.dataset.descriptionI18n,
-                ""
-            );
+            weatherModelDescription.textContent = option
+                ? translate(option.dataset.descriptionI18n, "")
+                : "";
             weatherModelRun.textContent = translate(timing[0], "—");
             weatherModelUpdate.textContent = translate(timing[1], "—");
         }
